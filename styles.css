@@ -1,0 +1,210 @@
+/* ===============================
+   Mustang Garage - Styles.css
+   =============================== */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: hsl(0, 0%, 93%); /* Gris claro metálico */
+  color: #111; /* Texto principal oscuro */
+  line-height: 1.6;
+}
+
+/* ====== Encabezados ====== */
+h1 {
+  color: hsl(0, 90%, 30%); /* Rojo oscuro Mustang */
+  border-bottom: 4px solid currentColor;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+}
+
+h2 { color: hsl(0, 80%, 30%); }
+
+/* ====== Texto general ====== */
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  color: hsl(0, 0%, 20%); /* Gris oscuro */
+}
+
+li { color: hsl(0, 0%, 15%); }
+
+th { color: hsl(0, 80%, 30%); }
+
+td { color: hsl(0, 0%, 15%); }
+
+/* ====== Enlaces ====== */
+a {
+  color: hsl(0, 90%, 25%); /* Rojo metálico */
+  border-bottom: 2px solid currentColor;
+  text-decoration: none;
+  transition: color .2s ease, border-color .2s ease;
+}
+
+a:hover { color: hsl(0, 100%, 35%); }
+
+/* ====== Imagen ====== */
+.object-fit-cover { object-fit: cover; }
+
+/* ====== Componentes visuales ====== */
+.card, .alert, .modal-content, section, footer {
+  background-color: #fff;
+  color: #111;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar, header {
+  background-color: hsl(0, 0%, 10%); /* Negro carbón */
+  color: #fff;
+}
+
+header h1 {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #ccc;
+  font-size: 1.1rem;
+}
+
+/* ====== Carrusel ====== */
+.carousel-caption h5, .carousel-caption p {
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* ====== Tablas ====== */
+table {
+  background-color: #fff;
+  border-collapse: collapse;
+}
+
+thead th {
+  background-color: hsl(0, 90%, 25%); /* Rojo Mustang */
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: hsl(0, 0%, 92%); /* Gris muy claro */
+}
+
+tfoot tr {
+  background-color: hsl(0, 0%, 85%);
+  font-weight: bold;
+}
+
+/* ====== Formularios ====== */
+form label {
+  color: hsl(0, 90%, 25%);
+  font-weight: 600;
+}
+
+input, textarea, select {
+  background-color: #fff;
+  color: #111;
+  border: 1px solid hsl(0, 0%, 70%);
+  border-radius: 4px;
+  padding: 6px 8px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: hsl(0, 90%, 40%);
+  box-shadow: 0 0 4px hsl(0, 90%, 70%);
+  outline: none;
+}
+
+/* ====== Botón flotante WhatsApp ====== */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #e50914; /* Rojo Mustang */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  z-index: 1055;
+  text-decoration: none;
+  transition: transform .2s ease, background-color .2s ease, opacity .2s ease;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  pointer-events: none;
+}
+
+/* Estado visible */
+.whatsapp-float.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Hover/focus */
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+  background-color: #ff2020;
+  transform: scale(1.08);
+  outline: none;
+}
+
+/* ====== Footer ====== */
+footer {
+  background-color: hsl(0, 0%, 10%);
+  color: #eee;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  border-top: 3px solid hsl(0, 90%, 30%);
+}
+
+footer a {
+  color: #e50914;
+  border: none;
+  margin: 0 8px;
+}
+
+footer a:hover {
+  color: #ff3030;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 575.98px) {
+  footer { padding-bottom: 84px; }
+}
+
+/* ====== Accesibilidad ====== */
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { transition: none; }
+}
+/* ===== Carrito de compras ===== */
+#modalCarrito .modal-content {
+  border: 2px solid #000;
+  background-color: #f8f8f8;
+}
+
+.btn-success {
+  background-color: #000;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #d4af37;
+  color: #000;
+}
+
+.badge.bg-danger {
+  font-size: 0.7rem;
+}
